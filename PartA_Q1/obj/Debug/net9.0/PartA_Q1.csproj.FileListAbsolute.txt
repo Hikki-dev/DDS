@@ -1,0 +1,14 @@
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/bin/Debug/net9.0/PartA_Q1
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/bin/Debug/net9.0/PartA_Q1.deps.json
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/bin/Debug/net9.0/PartA_Q1.runtimeconfig.json
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/bin/Debug/net9.0/PartA_Q1.dll
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/bin/Debug/net9.0/PartA_Q1.pdb
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/obj/Debug/net9.0/PartA_Q1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/obj/Debug/net9.0/PartA_Q1.AssemblyInfoInputs.cache
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/obj/Debug/net9.0/PartA_Q1.AssemblyInfo.cs
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/obj/Debug/net9.0/PartA_Q1.csproj.CoreCompileInputs.cache
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/obj/Debug/net9.0/PartA_Q1.dll
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/obj/Debug/net9.0/refint/PartA_Q1.dll
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/obj/Debug/net9.0/PartA_Q1.pdb
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/obj/Debug/net9.0/PartA_Q1.genruntimeconfig.cache
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartA_Q1/obj/Debug/net9.0/ref/PartA_Q1.dll

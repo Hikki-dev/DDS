@@ -1,0 +1,14 @@
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/bin/Debug/net9.0/PartB_Scenario02
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/bin/Debug/net9.0/PartB_Scenario02.deps.json
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/bin/Debug/net9.0/PartB_Scenario02.runtimeconfig.json
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/bin/Debug/net9.0/PartB_Scenario02.dll
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/bin/Debug/net9.0/PartB_Scenario02.pdb
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/obj/Debug/net9.0/PartB_Scenario02.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/obj/Debug/net9.0/PartB_Scenario02.AssemblyInfoInputs.cache
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/obj/Debug/net9.0/PartB_Scenario02.AssemblyInfo.cs
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/obj/Debug/net9.0/PartB_Scenario02.csproj.CoreCompileInputs.cache
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/obj/Debug/net9.0/PartB_Scenario02.dll
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/obj/Debug/net9.0/refint/PartB_Scenario02.dll
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/obj/Debug/net9.0/PartB_Scenario02.pdb
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/obj/Debug/net9.0/PartB_Scenario02.genruntimeconfig.cache
+/Users/hikki/Desktop/Assignments /2nd Year/Semester 2/DDS Assignment/PartB_Scenario02/obj/Debug/net9.0/ref/PartB_Scenario02.dll
